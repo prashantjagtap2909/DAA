@@ -3,9 +3,7 @@
 
 
 
-#include <iostream>
-#include <pthread.h>
-#include <time.h>
+#include <bits/stdc++.h>
 
 #define MAX 20
 #define THREAD_MAX 4
